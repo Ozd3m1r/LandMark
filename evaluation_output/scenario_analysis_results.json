@@ -1,0 +1,545 @@
+{
+  "scenario_statistics": {
+    "brightness_medium": {
+      "query_count": 13,
+      "recall@1": 0.9230769230769231,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.84907305",
+      "avg_confidence": "0.84907305",
+      "std_similarity": "0.04293724",
+      "accuracy_rate": 0.9230769230769231
+    },
+    "contrast_medium": {
+      "query_count": 10,
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.85635406",
+      "avg_confidence": "0.85635406",
+      "std_similarity": "0.033483274",
+      "accuracy_rate": 0.9
+    },
+    "color_variance_high": {
+      "query_count": 10,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.85596675",
+      "avg_confidence": "0.85596675",
+      "std_similarity": "0.042640045",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_111.89732142857143": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8326131",
+      "avg_confidence": "0.8326131",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_51.22193456056539": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8326131",
+      "avg_confidence": "0.8326131",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_57.91288410429553": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8326131",
+      "avg_confidence": "0.8326131",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_high": {
+      "query_count": 5,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.84201354",
+      "avg_confidence": "0.84201354",
+      "std_similarity": "0.050729945",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_134.8026851851852": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.89870036",
+      "avg_confidence": "0.89870036",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_62.88638777083523": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.89870036",
+      "avg_confidence": "0.89870036",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_64.2333836840035": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.89870036",
+      "avg_confidence": "0.89870036",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_variance_medium": {
+      "query_count": 5,
+      "recall@1": 0.8,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.84278804",
+      "avg_confidence": "0.84278804",
+      "std_similarity": "0.034651887",
+      "accuracy_rate": 0.8
+    },
+    "mean_brightness_87.18702690972222": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8009185",
+      "avg_confidence": "0.8009185",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_47.40329084294249": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8009185",
+      "avg_confidence": "0.8009185",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_49.421949028918256": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8009185",
+      "avg_confidence": "0.8009185",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "brightness_bright": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8581402",
+      "avg_confidence": "0.8581402",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_178.8726265625": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8581402",
+      "avg_confidence": "0.8581402",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_59.358345291078656": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8581402",
+      "avg_confidence": "0.8581402",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_65.10746934786509": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8581402",
+      "avg_confidence": "0.8581402",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_137.69223273669797": {
+      "query_count": 1,
+      "recall@1": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.80183744",
+      "avg_confidence": "0.80183744",
+      "std_similarity": "0.0",
+      "accuracy_rate": 0.0
+    },
+    "contrast_value_40.390198321137206": {
+      "query_count": 1,
+      "recall@1": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.80183744",
+      "avg_confidence": "0.80183744",
+      "std_similarity": "0.0",
+      "accuracy_rate": 0.0
+    },
+    "color_std_43.22799167473502": {
+      "query_count": 1,
+      "recall@1": 0.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.80183744",
+      "avg_confidence": "0.80183744",
+      "std_similarity": "0.0",
+      "accuracy_rate": 0.0
+    },
+    "mean_brightness_108.70698008796094": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.7711098",
+      "avg_confidence": "0.7711098",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_72.51376019921031": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.7711098",
+      "avg_confidence": "0.7711098",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_72.3453144424801": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.7711098",
+      "avg_confidence": "0.7711098",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_138.53188305847075": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8933861",
+      "avg_confidence": "0.8933861",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_59.95165466868751": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8933861",
+      "avg_confidence": "0.8933861",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_59.9516546686875": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8933861",
+      "avg_confidence": "0.8933861",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_102.3276194313718": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.86084753",
+      "avg_confidence": "0.86084753",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_55.01359685724893": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.86084753",
+      "avg_confidence": "0.86084753",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_64.1866482279067": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.86084753",
+      "avg_confidence": "0.86084753",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_132.2524276947938": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.7916311",
+      "avg_confidence": "0.7916311",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_70.78312281099905": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.7916311",
+      "avg_confidence": "0.7916311",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_71.75485962447736": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.7916311",
+      "avg_confidence": "0.7916311",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_136.26540817432783": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87711006",
+      "avg_confidence": "0.87711006",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_43.00242654553571": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87711006",
+      "avg_confidence": "0.87711006",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_41.42015547000879": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87711006",
+      "avg_confidence": "0.87711006",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_128.2541569086651": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.85655576",
+      "avg_confidence": "0.85655576",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_46.332932926662664": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.85655576",
+      "avg_confidence": "0.85655576",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_48.85682625998415": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.85655576",
+      "avg_confidence": "0.85655576",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "brightness_dark": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87751853",
+      "avg_confidence": "0.87751853",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_76.56768095238095": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87751853",
+      "avg_confidence": "0.87751853",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_32.83145607763344": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87751853",
+      "avg_confidence": "0.87751853",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_35.854484813265266": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.87751853",
+      "avg_confidence": "0.87751853",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_135.38156834646924": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.873322",
+      "avg_confidence": "0.873322",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_71.37390457537776": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.873322",
+      "avg_confidence": "0.873322",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_74.50522791334815": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.873322",
+      "avg_confidence": "0.873322",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_112.29742": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.9046134",
+      "avg_confidence": "0.9046134",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_54.46398256043713": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.9046134",
+      "avg_confidence": "0.9046134",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_56.27400621078797": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.9046134",
+      "avg_confidence": "0.9046134",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "mean_brightness_127.72038033893107": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8753046",
+      "avg_confidence": "0.8753046",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "contrast_value_67.32396402692859": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8753046",
+      "avg_confidence": "0.8753046",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    },
+    "color_std_72.00098703665827": {
+      "query_count": 1,
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "avg_similarity": "0.8753046",
+      "avg_confidence": "0.8753046",
+      "std_similarity": "0.0",
+      "accuracy_rate": 1.0
+    }
+  },
+  "comparative_analysis": {
+    "bright_vs_dark": {
+      "bright_recall@1": 0.9401709401709402,
+      "dark_recall@1": 1.0,
+      "performance_gap": -0.05982905982905984,
+      "analysis": "Bright images perform worse than dark images"
+    },
+    "performance_extremes": {
+      "best_scenario": {
+        "name": "color_variance_high",
+        "recall@1": 1.0,
+        "query_count": 10
+      },
+      "worst_scenario": {
+        "name": "mean_brightness_137.69223273669797",
+        "recall@1": 0.0,
+        "query_count": 1
+      }
+    }
+  },
+  "timestamp": "2026-02-26T12:26:22.969904"
+}
